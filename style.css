@@ -1,0 +1,93 @@
+ body {
+   font-family: Arial, sans-serif;
+   background: #f4f4f9;
+   margin: 0;
+   padding: 20px;
+ }
+
+ h1 {
+   text-align: center;
+   color: #333;
+ }
+
+ .container {
+   max-width: 700px;
+   margin: auto;
+   background: #fff;
+   padding: 20px;
+   border-radius: 8px;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+ }
+
+ .saldo {
+   font-size: 1.5em;
+   margin-bottom: 20px;
+   text-align: center;
+ }
+
+ form {
+   display: flex;
+   gap: 10px;
+   margin-bottom: 20px;
+   flex-wrap: wrap;
+ }
+
+ input,
+ select,
+ button {
+   padding: 10px;
+   font-size: 1em;
+ }
+
+ button {
+   background: #4CAF50;
+   color: white;
+   border: none;
+   cursor: pointer;
+   border-radius: 5px;
+ }
+
+ button:hover {
+   background: #45a049;
+ }
+
+ ul {
+   list-style: none;
+   padding: 0;
+ }
+
+ li {
+   background: #eee;
+   margin: 5px 0;
+   padding: 10px;
+   border-radius: 5px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+ }
+
+ .receita {
+   color: green;
+ }
+
+ .despesa {
+   color: red;
+ }
+
+ .acoes button {
+   margin-left: 5px;
+   background: #007BFF;
+ }
+
+ .acoes .excluir {
+   background: #dc3545;
+ }
+
+ canvas {
+   margin-top: 20px;
+ }
+
+ .metas {
+   margin-top: 20px;
+   text-align: center;
+ }
